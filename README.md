@@ -1,8 +1,6 @@
 ## EXPERIMENT NO. 2 – OCC AND LOAD CHARACTERISTICS OF D.C. SHUNT GENERATOR
 
 | **Name:** |LINCE GIYO L| **Reg. No.:** |212225100023|
-|---|---|---|---|
-| **Date:** |06-12-2026|
 
 ---
 
